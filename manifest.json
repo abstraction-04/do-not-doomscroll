@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Mindful Scroller",
+    "version": "1.0",
+    "description": "Add reflection to infinite feeds.",
+    "permissions": [
+      "storage",
+      "notifications"
+    ],
+    "host_permissions": [
+      "*://*.youtube.com/*",
+      "*://*.instagram.com/*"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "content_scripts": [
+      {
+        "matches": [
+          "*://*.youtube.com/shorts/*",
+          "*://*.instagram.com/reels/*",
+          "*://*.instagram.com/"
+        ],
+        "js": ["content.js"],
+        "css": ["styles.css"]
+      }
+    ]
+  }
