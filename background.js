@@ -15,6 +15,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
             priority: 2
         });
         
+        
         // Let the content script know we handled it
         sendResponse({ status: "Notification fired" });
     }
